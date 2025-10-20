@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guar Gum - Fresh Farm Products</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .product-detail {
+            padding: 100px 0 50px;
+        }
+        .product-detail-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+        .product-detail-image {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .back-btn {
+            background: #95a5a6;
+            color: white;
+            margin-bottom: 2rem;
+        }
+        .back-btn:hover {
+            background: #7f8c8d;
+        }
+        @media (max-width: 768px) {
+            .product-detail-content {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+    <div class="container">
+        <h1 class="logo">Fresh Farm</h1>
+        <nav class="nav">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#products">Products</a>
+            <a href="../about.html">About</a>
+            <a href="../contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+    <section class="product-detail">
+        <div class="container">
+            <a href="../index.html" class="btn back-btn">← Back to Products</a>
+            
+            <div class="product-detail-content">
+                <div>
+                    <img src="../images/cotton.jpg" alt="Guar Gum" class="product-detail-image">
+                </div>
+                <div>
+                    <h1>Organic Cotton</h1>
+                    <p class="price">$12.99 per kg</p>
+                    <p><strong>Description:</strong></p>
+                    <p>Our premium organic Cotton is sourced directly from our sustainable farms. </p>
+                    
+                    <p><strong>Benefits:</strong></p>
+                    <ul>
+                        <li>100% Organic and Natural</li>
+                        <li>Excellent thickening properties</li>
+                        <li>Gluten-free alternative</li>
+                        <li>Rich in dietary fiber</li>
+                        <li>Ideal for food processing</li>
+                    </ul>
+                    
+                    <p><strong>Uses:</strong></p>
+                    <ul>
+                        <li>Food industry: ice cream, sauces, baked goods</li>
+                        <li>Pharmaceutical applications</li>
+                        <li>Textile industry</li>
+                        <li>Paper manufacturing</li>
+                    </ul>
+                    
+                    <p><strong>Storage:</strong> Store in a cool, dry place away from direct sunlight.</p>
+                    
+                    <button class="btn buy-now" onclick="addToCartAndRedirect()">Add to Cart - $12.99/kg</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        function addToCartAndRedirect() {
+            // You can enhance this to actually add to cart
+            alert('Cotton added to cart!');
+            window.location.href = '../index.html';
+        }
+    </script>
+</body>
+</html>

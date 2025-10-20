@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Fresh Farm Products</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-hero {
+            background: linear-gradient(rgba(45, 80, 22, 0.8), rgba(45, 80, 22, 0.8)), 
+                        url('images/farm-about.jpg') center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 0 60px;
+            margin-top: 60px;
+        }
+
+        .about-content {
+            padding: 80px 0;
+        }
+
+        .about-section {
+            margin-bottom: 4rem;
+        }
+
+        .about-section h2 {
+            color: #2d5016;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            font-size: 2.2rem;
+        }
+
+        .about-section p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .value-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .value-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .value-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .value-card h3 {
+            color: #2d5016;
+            margin-bottom: 1rem;
+        }
+
+        .team-section {
+            background: #f8f9fa;
+            padding: 4rem 0;
+            margin: 4rem 0;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .team-member {
+            text-align: center;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .member-image {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            border: 5px solid #2d5016;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-card {
+            text-align: center;
+            padding: 2rem;
+            background: #2d5016;
+            color: white;
+            border-radius: 10px;
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .timeline {
+            max-width: 800px;
+            margin: 3rem auto;
+            position: relative;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #2d5016;
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            margin-bottom: 3rem;
+            position: relative;
+            width: 50%;
+            padding: 0 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            left: 0;
+        }
+
+        .timeline-item:nth-child(even) {
+            left: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .timeline-content::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            width: 20px;
+            height: 20px;
+            background: #2d5016;
+            border-radius: 50%;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::after {
+            right: -40px;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::after {
+            left: -40px;
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+            
+            .timeline-item {
+                width: 100%;
+                left: 0 !important;
+                padding-left: 50px;
+                padding-right: 0;
+            }
+            
+            .timeline-content::after {
+                left: -30px !important;
+                right: auto !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+    <div class="container">
+        <h1 class="logo">Fresh Farm</h1>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="index.html#products">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <div class="container">
+            <h1>Our Farming Story</h1>
+            <p>Growing with tradition, harvesting with innovation since 1985</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-content">
+        <div class="container">
+            <!-- Company Story -->
+            <div class="about-section">
+                <h2>Welcome to Fresh Farm</h2>
+                <p>
+                    Established in 1985 in the fertile lands of Nashik, Maharashtra, Fresh Farm has been a trusted name 
+                    in organic farming for nearly four decades. What started as a small family-owned farm has grown into 
+                    a sustainable agricultural enterprise while maintaining our core values of quality, purity, and 
+                    environmental stewardship.
+                </p>
+                <p>
+                    Our journey began when our founder, Mr. Rajesh Patil, inherited 50 acres of farmland from his 
+                    ancestors. Instead of following conventional farming methods, he chose the path of organic 
+                    agriculture, believing in working with nature rather than against it.
+                </p>
+            </div>
+
+            <!-- Mission & Vision -->
+            <div class="about-section">
+                <h2>Our Mission & Vision</h2>
+                <p><strong>Mission:</strong> To provide 100% organic, chemical-free farm products while promoting sustainable farming practices that protect our environment and support local farming communities.</p>
+                <p><strong>Vision:</strong> To become India's most trusted organic farm brand, setting new standards in quality, sustainability, and customer satisfaction.</p>
+            </div>
+
+            <!-- Our Values -->
+            <div class="about-section">
+                <h2>Our Core Values</h2>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">🌱</div>
+                        <h3>Organic Purity</h3>
+                        <p>100% chemical-free farming using traditional and modern organic techniques</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🤝</div>
+                        <h3>Fair Trade</h3>
+                        <p>Ensuring fair prices for farmers and quality products for customers</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">🌍</div>
+                        <h3>Sustainability</h3>
+                        <p>Protecting the environment through eco-friendly farming practices</p>
+                    </div>
+                    <div class="value-card">
+                        <div class="value-icon">⭐</div>
+                        <h3>Quality First</h3>
+                        <p>Rigorous quality checks to ensure only the best reaches your home</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Company Stats -->
+            <div class="about-section">
+                <h2>Our Journey in Numbers</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">39+</div>
+                        <div class="stat-label">Years of Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Acres of Farmland</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Farm Families Supported</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">10K+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Our Timeline -->
+            <div class="about-section">
+                <h2>Our Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>1985</h3>
+                            <p><strong>Foundation</strong><br>Started with 50 acres of ancestral farmland in Nashik</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>1995</h3>
+                            <p><strong>Organic Certification</strong><br>Received first organic certification from APEDA</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2005</h3>
+                            <p><strong>Expansion</strong><br>Expanded to 200 acres and added new crop varieties</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2015</h3>
+                            <p><strong>Technology Adoption</strong><br>Implemented modern irrigation and soil testing</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2020</h3>
+                            <p><strong>Digital Presence</strong><br>Launched ecommerce platform to reach customers directly</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>2024</h3>
+                            <p><strong>Sustainable Goals</strong><br>Committed to 100% renewable energy by 2025</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Farming Practices -->
+            <div class="about-section">
+                <h2>Our Farming Practices</h2>
+                <p>
+                    We follow traditional Indian farming wisdom combined with modern organic techniques. Our practices include:
+                </p>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h3>Natural Fertilizers</h3>
+                        <p>Using cow dung, compost, and green manure instead of chemical fertilizers</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Crop Rotation</h3>
+                        <p>Maintaining soil health through strategic crop rotation practices</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Water Conservation</h3>
+                        <p>Implementing drip irrigation and rainwater harvesting systems</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Natural Pest Control</h3>
+                        <p>Using neem-based solutions and companion planting methods</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Team Section -->
+            <div class="team-section">
+                <div class="container">
+                    <h2 style="text-align: center; color: #2d5016; margin-bottom: 3rem;">Meet Our Leadership</h2>
+                    <div class="team-grid">
+                        <div class="team-member">
+                            <img src="images/founder.jpg" alt="Rajesh Patil" class="member-image">
+                            <h3>Rajesh Patil</h3>
+                            <p><strong>Founder & CEO</strong></p>
+                            <p>With 39 years in organic farming, Rajesh leads our vision for sustainable agriculture</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="images/director.jpg" alt="Priya Patil" class="member-image">
+                            <h3>Priya Patil</h3>
+                            <p><strong>Operations Director</strong></p>
+                            <p>Manages farm operations and ensures quality control across all processes</p>
+                        </div>
+                        <div class="team-member">
+                            <img src="images/agriculture-expert.jpg" alt="Dr. Amit Sharma" class="member-image">
+                            <h3>Dr. Amit Sharma</h3>
+                            <p><strong>Agriculture Expert</strong></p>
+                            <p>PhD in Organic Farming, oversees sustainable practices and innovation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Certifications -->
+            <div class="about-section">
+                <h2>Certifications & Recognition</h2>
+                <p>We are proud to be certified by leading agricultural bodies:</p>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <h3>APEDA Certified</h3>
+                        <p>Organic certification from Agricultural and Processed Food Products Export Development Authority</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>India Organic</h3>
+                        <p>Certified by National Program for Organic Production, Government of India</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>Green Business Award</h3>
+                        <p>Recipient of Maharashtra Green Business Award 2022</p>
+                    </div>
+                    <div class="value-card">
+                        <h3>ISO 9001:2015</h3>
+                        <p>Quality management system certification for consistent product quality</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Simple animation for stats
+        document.addEventListener('DOMContentLoaded', function() {
+            const statNumbers = document.querySelectorAll('.stat-number');
+            
+            statNumbers.forEach(stat => {
+                const target = parseInt(stat.textContent);
+                let current = 0;
+                const increment = target / 50;
+                const timer = setInterval(() => {
+                    current += increment;
+                    if (current >= target) {
+                        current = target;
+                        clearInterval(timer);
+                    }
+                    stat.textContent = Math.floor(current) + (stat.textContent.includes('+') ? '+' : '');
+                }, 30);
+            });
+        });
+    </script>
+</body>
+</html>
